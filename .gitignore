@@ -1,0 +1,17 @@
+# AI Models
+*.bin
+*.gguf
+*.ggml
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+ENV/
+env/
+
+# OS
+.DS_Store
+Thumbs.db
